@@ -1,0 +1,37 @@
+{
+  "name": "sjbit-day-1-student-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "combined": "tsx combined_module/combined_day1.ts",
+    "combined:ui": "node combined_module/combined_ui/run_combined.mjs",
+    "mod1": "node standalone_modules/run_mod.mjs 1",
+    "mod2": "node standalone_modules/run_mod.mjs 2",
+    "mod3": "node standalone_modules/run_mod.mjs 3",
+    "mod4": "node standalone_modules/run_mod.mjs 4",
+    "mod5": "node standalone_modules/run_mod.mjs 5",
+    "mod6": "node standalone_modules/run_mod.mjs 6",
+    "mod7": "node standalone_modules/run_mod.mjs 7",
+    "mod8": "node standalone_modules/run_mod.mjs 8",
+    "mod9": "node standalone_modules/run_mod.mjs 9",
+    "mod10": "node standalone_modules/run_mod.mjs 10",
+    "hackathon": "tsx src/modules/day1_hackathon/team_template_project.ts",
+    "hackathon:pair": "tsx src/modules/day1_hackathon/team_template_app.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.5.3",
+    "vite": "^8.4.0"
+  }
+}
